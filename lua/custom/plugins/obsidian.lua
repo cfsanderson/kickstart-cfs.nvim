@@ -1,3 +1,6 @@
+-- Skipped on machines without the vault (set vim.g.machine_profile in local.lua)
+if vim.g.machine_profile == 'pi' then return end
+
 -- https://github.com/epwalsh/obsidian.nvim
 vim.pack.add {
   'https://github.com/epwalsh/obsidian.nvim',
